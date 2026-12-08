@@ -34,4 +34,4 @@
 
 ## Результат
 
-![Результат программы](img/result-Kadralieva.png)
+![Результат программы](img/result-Kadralievaa.png)
